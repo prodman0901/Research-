@@ -4,3 +4,5 @@ nohup.out
 .cache_monthly/
 .cache_world/
 world_monthly_long.csv
+.cache_world_annual/
+world_annual_long.csv
