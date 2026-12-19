@@ -2,3 +2,5 @@
 nohup.out
 .cache_fy/
 .cache_monthly/
+.cache_world/
+world_monthly_long.csv
