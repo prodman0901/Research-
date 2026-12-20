@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Brand · Free breakdowns</title>
+<title>Import Gap · What India still imports</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -53,21 +53,21 @@
 </head>
 <body>
 <div class="wrap">
-  <p class="kicker">Your Brand · @yourhandle</p>
-  <h1>Every topic has a <span>story.</span></h1>
-  <p class="lead">Free PDF breakdowns for every post, with sources. Tap a card to open it.</p>
+  <p class="kicker">Import Gap · FY26 data</p>
+  <h1>What India imports, you could <span>make.</span></h1>
+  <p class="lead">Products with ₹1,000 Cr+ in trade, ranked by how easy they are to start making. Source: UN Comtrade and TradeStat.</p>
 
-  <input class="search" id="q" type="search" placeholder="Search: topic, keyword…" autocomplete="off">
+  <input class="search" id="q" type="search" placeholder="Search: furniture, toys, China…" autocomplete="off">
 
   <div class="list" id="list"></div>
   <p class="empty" id="empty">Nothing matches yet. Comment a request on a post and it might be next.</p>
 
   <div class="foot">
     <p class="serif">What should I break down next?</p>
-    <p>Comment on any post and tell me.</p>
+    <p>Tell me and I'll pull the data.</p>
     <a href="https://www.instagram.com/">Follow @yourhandle</a>
   </div>
-  <p class="note">For education only, not professional advice.</p>
+  <p class="note">Ease ratings are unverified estimates. For research only.</p>
 </div>
 
 <script>
@@ -77,9 +77,256 @@ const D = id => 'https://drive.google.com/file/d/' + id + '/view';
 // liveAt (opt.) -> card stays hidden until this time (ISO string)
 // keys          -> extra words the search box matches
 const items = [
-  {tag:'Featured', title:'Partner name', hook:'Pinned card for a sponsor, product or your own link.', num:'₹0', sub:'short stat line', url:'https://example.com', cta:'Visit website →', pin:true, keys:'partner sponsor'},
-  {tag:'Breakdown', title:'Example topic two', hook:'One-sentence hook with the single most surprising number.', num:'₹500 Cr', sub:'what the number means', url:D('FILE_ID_2'), keys:'example two keywords'},
-  {tag:'Breakdown', title:'Example topic one', hook:'Another hook. Keep it to two short sentences.', num:'42%', sub:'what the number means', url:D('FILE_ID_1'), keys:'example one keywords', liveAt:'2026-01-01T00:00:00+05:30'}
+ {
+  "tag": "Easy to make · Footwear",
+  "title": "Shoe uppers",
+  "hook": "India imports ₹462 Cr a year, 55% from China; imports grew 20%. India already exports ₹2,236 Cr.",
+  "num": "₹2,236 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Footwear 640610 China"
+ },
+ {
+  "tag": "Easy to make · Furniture & fittings",
+  "title": "Metal almirahs, beds, racks, shelves, lockers",
+  "hook": "India imports ₹2,151 Cr a year, 74% from China; imports grew 38%. India already exports ₹1,864 Cr.",
+  "num": "₹2,151 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Furniture & fittings 940320 China"
+ },
+ {
+  "tag": "Easy to make · Metal hardware",
+  "title": "Door hinges, handles, window stays, curtain ra",
+  "hook": "India imports ₹884 Cr a year, 65% from China; imports grew 18%. India already exports ₹1,860 Cr.",
+  "num": "₹1,860 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Metal hardware 830241 China"
+ },
+ {
+  "tag": "Easy to make · Toys & sports",
+  "title": "Toys, dolls, scooters, puzzles, models",
+  "hook": "India imports ₹842 Cr a year, 57% from China; imports grew 25%. India already exports ₹1,768 Cr.",
+  "num": "₹1,768 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Toys & sports 950300 China"
+ },
+ {
+  "tag": "Easy to make · Adhesives",
+  "title": "Retail glues up to 1 kg: super glue, epoxy, wo",
+  "hook": "India imports ₹1,568 Cr a year, 54% from China; imports grew 18%.",
+  "num": "₹1,568 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Adhesives 350699 China"
+ },
+ {
+  "tag": "Easy to make · Furniture & fittings",
+  "title": "Metal furniture frames, legs, fittings",
+  "hook": "India imports ₹1,498 Cr a year, 53% from China; imports grew 30%.",
+  "num": "₹1,498 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Furniture & fittings 940399 China"
+ },
+ {
+  "tag": "Easy to make · Food",
+  "title": "Roasted/flavoured nuts and seeds, mixes",
+  "hook": "India imports ₹1,401 Cr a year, 72% from Indonesia; imports grew 136%. India already exports ₹935 Cr.",
+  "num": "₹1,401 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Food 200819 Indonesia"
+ },
+ {
+  "tag": "Medium · Metal hardware",
+  "title": "Steel hooks, baskets, brackets, small fabricat",
+  "hook": "India imports ₹10,583 Cr a year, 51% from China; imports grew 25%. India already exports ₹8,788 Cr.",
+  "num": "₹10,583 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Metal hardware 732690 China"
+ },
+ {
+  "tag": "Medium · Auto & two-wheeler",
+  "title": "Motorcycle handlebars, mirrors, levers, footre",
+  "hook": "India imports ₹4,938 Cr a year, 75% from China; imports grew 24%. India already exports ₹8,731 Cr.",
+  "num": "₹8,731 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Auto & two-wheeler 871410 China"
+ },
+ {
+  "tag": "Medium · Plastics & packaging",
+  "title": "Self-adhesive vinyl sheets, stickers, protecti",
+  "hook": "India imports ₹6,464 Cr a year, 58% from China; imports grew 6%. India already exports ₹1,325 Cr.",
+  "num": "₹6,464 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Plastics & packaging 391990 China"
+ },
+ {
+  "tag": "Medium · Furniture & fittings",
+  "title": "Wooden dining/living-room furniture",
+  "hook": "India imports ₹637 Cr a year, 52% from China; imports grew 38%. India already exports ₹5,451 Cr.",
+  "num": "₹5,451 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Furniture & fittings 940360 China"
+ },
+ {
+  "tag": "Medium · Food/flavour",
+  "title": "Essential-oil concentrates, oleoresins",
+  "hook": "India imports ₹1,455 Cr a year, 70% from China; imports grew 17%. India already exports ₹4,778 Cr.",
+  "num": "₹4,778 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Food/flavour 330190 China"
+ },
+ {
+  "tag": "Medium · Fasteners",
+  "title": "Screws and bolts",
+  "hook": "India imports ₹4,237 Cr a year, 25% from China; imports grew 4%. India already exports ₹3,651 Cr.",
+  "num": "₹4,237 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Fasteners 731815 China"
+ },
+ {
+  "tag": "Medium · Plastics & packaging",
+  "title": "Glass bottles and jars for food and drinks",
+  "hook": "India imports ₹1,086 Cr a year, 59% from China; imports grew 20%. India already exports ₹3,840 Cr.",
+  "num": "₹3,840 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Plastics & packaging 701090 China"
+ },
+ {
+  "tag": "Medium · Plastics & packaging",
+  "title": "Plastic sheet/film",
+  "hook": "India imports ₹2,783 Cr a year, 55% from China; imports grew 1%. India already exports ₹3,010 Cr.",
+  "num": "₹3,010 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Plastics & packaging 392190 China"
+ },
+ {
+  "tag": "Medium · Abrasives & tooling",
+  "title": "Stamping and punching dies",
+  "hook": "India imports ₹2,565 Cr a year, 59% from Rep. of Korea; imports grew 26%.",
+  "num": "₹2,565 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Abrasives & tooling 820730 Rep. of Korea"
+ },
+ {
+  "tag": "Medium · Auto & two-wheeler",
+  "title": "Suspension parts and shock absorbers",
+  "hook": "India imports ₹2,195 Cr a year, 37% from China; imports grew 22%. India already exports ₹2,471 Cr.",
+  "num": "₹2,471 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Auto & two-wheeler 870880 China"
+ },
+ {
+  "tag": "Medium · Abrasives & tooling",
+  "title": "Grinding, cutting and sharpening wheels",
+  "hook": "India imports ₹2,100 Cr a year, 66% from China; imports grew 2%.",
+  "num": "₹2,100 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Abrasives & tooling 680422 China"
+ },
+ {
+  "tag": "Medium · Toys & sports",
+  "title": "Gym and athletics equipment",
+  "hook": "India imports ₹2,097 Cr a year, 81% from China; imports grew 25%.",
+  "num": "₹2,097 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Toys & sports 950691 China"
+ },
+ {
+  "tag": "Medium · Food",
+  "title": "Biscuits, cookies, wafers, crackers",
+  "hook": "India imports ₹840 Cr a year, 51% from Indonesia; imports grew 39%. India already exports ₹1,802 Cr.",
+  "num": "₹1,802 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Food 190590 Indonesia"
+ },
+ {
+  "tag": "Medium · Fasteners",
+  "title": "Threaded nuts (cold-forged)",
+  "hook": "India imports ₹1,661 Cr a year, 26% from China; imports grew 18%. India already exports ₹896 Cr.",
+  "num": "₹1,661 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Fasteners 731816 China"
+ },
+ {
+  "tag": "Medium · Adhesives",
+  "title": "PVA, acrylic, rubber and construction adhesives",
+  "hook": "India imports ₹1,616 Cr a year, 52% from China; imports grew 9%. India already exports ₹712 Cr.",
+  "num": "₹1,616 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Adhesives 350691 China"
+ },
+ {
+  "tag": "Medium · Auto & two-wheeler",
+  "title": "Trailer axles, hitches, wheels",
+  "hook": "India imports ₹472 Cr a year, 71% from China; imports grew 24%. India already exports ₹1,426 Cr.",
+  "num": "₹1,426 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Auto & two-wheeler 871690 China"
+ },
+ {
+  "tag": "Medium · Plastics & packaging",
+  "title": "Rigid PVC sheet and film",
+  "hook": "India imports ₹1,398 Cr a year, 70% from China; imports grew 17%. India already exports ₹743 Cr.",
+  "num": "₹1,398 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Plastics & packaging 392049 China"
+ },
+ {
+  "tag": "Medium · Metal hardware",
+  "title": "Brackets, hinges, latches for vehicles and lug",
+  "hook": "India imports ₹1,033 Cr a year, 51% from China; imports grew 14%.",
+  "num": "₹1,033 Cr",
+  "sub": "FY26 imports or exports, whichever is larger",
+  "url": "https://github.com/yatharthaitools-tech/Research-/blob/main/import-gap/opportunities_1000cr_plus_fy26.csv",
+  "cta": "See data →",
+  "keys": "Metal hardware 830249 China"
+ }
 ];
 const list = document.getElementById('list'), empty = document.getElementById('empty'), q = document.getElementById('q');
 const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
