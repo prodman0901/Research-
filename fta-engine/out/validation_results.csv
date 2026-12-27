@@ -1,0 +1,13 @@
+check,passed,detail
+"UAE Annex 2B total lines ~7,581 (official FAQ)",True,parsed 7580
+"UAE 5-year phase-out lines = 1,089 (official FAQ)",True,parsed 1089
+UAE 10-year phase-out lines = 180 (official FAQ),True,parsed 180
+UAE tariff-reduction lines = 35 (official FAQ),True,parsed 35
+UAE phase-out is non-increasing across years (A/C/D/E),True,monotone check
+"Australia tariff lines parsed (>6,000)",True,6707 lines
+gross = baseline - preferential (identity),True,
+net(base) = gross - cost (identity),True,
+no negative gross opportunity,True,min 0.00
+no duplicate destination+HS6 rows (no double count),True,
+pref rate never above MFN,True,
+12 random UAE lines re-found in source PDF text with same base rate,True,12/12

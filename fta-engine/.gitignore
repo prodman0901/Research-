@@ -1,0 +1,4 @@
+data/raw/abf/
+data/raw/comtrade/
+logs/*.log
+__pycache__/

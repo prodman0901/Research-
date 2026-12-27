@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/Emblem_of_India.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOC</title>
+
+    <!-- Bhashini Translation Script -->
+    <script src="https://translation-plugin.bhashini.co.in/v2/website_translation_utility.js"></script>
+
+    <!-- Default Language Hindi -->
+    <script>
+      (function () {
+        const key = "preferredLanguage";
+
+        if (!sessionStorage.getItem(key)) {
+          const lang = "hi";
+
+          sessionStorage.setItem(key, lang);
+
+          localStorage.setItem(key, lang);
+        }
+      })();
+    </script>
+
+    <!-- Early Redirect Logic - Safe for Both Domains -->
+    <!-- <script>
+    (function () {
+      const ENGLISH_DOMAIN = "www.commerce.gov.in";
+      const HINDI_DOMAIN    = "xn--31bju5bj7ad2effd9n.xn--11b7cb3a6a.xn--h2brj9c";
+
+      // ==================== CONTROL FLAG ====================
+      const ENABLE_DEFAULT_HINDI_REDIRECT = false;   // Production = true, Local Testing = false
+
+      const hostname = window.location.hostname;
+      const pathname = window.location.pathname || "/";
+      const hash     = window.location.hash || "#/";
+      const searchParams = new URLSearchParams(window.location.search);
+
+      const targetLang = searchParams.get("target_lang");
+      const storageKey = "preferredLanguage";
+
+      const isHindiDomain = hostname.includes(HINDI_DOMAIN);
+ 
+      // =============== DEFAULT REDIRECT TO HINDI (English side only) ===============
+      if (ENABLE_DEFAULT_HINDI_REDIRECT && !targetLang && !isHindiDomain) {
+        
+        let baseUrl = `https://${HINDI_DOMAIN}` 
+        
+
+        const redirectUrl = `${baseUrl}${pathname}?target_lang=hi${hash}`;
+
+        console.log("%c→ Default Redirecting to Hindi Domain", "color:#d32f2f; font-weight:bold", redirectUrl);
+        window.location.replace(redirectUrl);
+        return;
+      }
+
+      // =============== EXPLICIT LANGUAGE SWITCH ===============
+
+      // Case 1: User wants Hindi (from English side)
+      if (targetLang === "hi" && !isHindiDomain) {
+        let baseUrl = `https://${HINDI_DOMAIN}`;
+
+        const redirectUrl = `${baseUrl}${pathname}?target_lang=hi${hash}`;
+        console.log("%c↪️ Redirecting to Hindi Domain", "color:#d32f2f", redirectUrl);
+        window.location.replace(redirectUrl);
+        return;
+      }
+
+      // Case 2: User wants English (from Hindi domain only)
+      if (targetLang === "en" && isHindiDomain) {
+        const cleanPath = pathname;
+        const redirectUrl = `https://${ENGLISH_DOMAIN}${cleanPath}?target_lang=en${hash}`;
+
+        console.log("%c↪️ Redirecting to English Domain", "color:#1976d2", redirectUrl);
+        window.location.replace(redirectUrl);
+        return;
+      }
+
+      // =============== OTHER LANGUAGES (No Redirect) ===============
+      if (targetLang && !["en", "hi"].includes(targetLang)) {
+        localStorage.setItem(storageKey, targetLang);
+        sessionStorage.setItem(storageKey, targetLang);
+      }
+
+      // Clean URL after delay (MEITY Pattern)
+      if (targetLang) {
+        setTimeout(() => {
+          const cleanUrl = pathname + hash;
+          window.history.replaceState(null, "", cleanUrl);
+          console.log("%c🧹 Clean URL applied", "color:#666");
+        }, 800);
+      }
+    })();
+  </script> -->
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="/css/bootstarp.min.css" />
+    <link rel="stylesheet" href="/css/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="/fonts/bootstrap-icons.woff" />
+    <link rel="stylesheet" href="/fonts/bootstrap-icons.woff2" />
+    <link rel="stylesheet" href="/css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="/css/owl.theme.default.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <link rel="stylesheet" href="/css/css2.css" />
+
+    <!-- Google Analytics -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-JST4H9MF23"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-JST4H9MF23", { debug_mode: true });
+    </script>
+    <script type="module" crossorigin src="/assets/index-BJpDvz5P.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CdG_Sbp4.css">
+  
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="6526G-3CCNU-EUEKL-WDYWK-UWWJ7",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"6526G-3CCNU-EUEKL-WDYWK-UWWJ7";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="ubhwu5yxibyj62zroc2q-f-c8c654175-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1659530","ak.ai":parseInt("1069719",10),"ak.ol":"0","ak.cr":17,"ak.ipv":4,"ak.proto":"h2","ak.rid":"5ce9815","ak.r":41993,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":15996,"ak.gh":"23.52.43.159","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1798402229","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==ABNy+UYhl+SbPNbmPVGm3iei/gPjOZB6dvrxJtj5SYUscNFq5JYdfue4sXnc1McSquVQMeYiNWoNlAucTZUEzGvRL4PAbLb6KM1TM5qdwcrXo/RpT1YI3AX9RCfLt/OihpN2sM8YGMvm3yXr1xcbCpXVfUDvcEHli6Z2/93XdL8xWAxc0m2VNIc+82Qonr+5EESVOyNg0OdLTt1ipU5FY1KT8wk7gA2+Py2Novr56Y9mNw3jIo7E+OUxjBzmNWr6mhwBpxjEMYSi/QZqne6NlQaFRu7KpaK9tJGKMP91oijmnYgaNZ3p0KQjCS1z/DZuyCDUPGWQBImmjN3DWvUolDbJRHTxQf7e0PvhOm2Cnum0YpbUGZayk0LJZN8+9OuvEQmpbhLrKsKeHLg7lenIZvoUPsBVy+Rist3TIAHYF44=","ak.pv":"24","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+
+  <body class="hide-image low-saturation">
+    <div id="root"></div>
+
+    <script src="/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/jquery-3.7.1.min.js"></script>
+    <script src="/js/owl.carousel.js"></script>
+    <script src="/js/jquery.easy-ticker.min.js"></script>
+    <script src="/js/custom.js"></script>
+  </body>
+</html>

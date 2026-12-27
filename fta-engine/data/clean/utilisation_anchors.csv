@@ -1,0 +1,3 @@
+destination,rate,anchor_type,basis,source,verified_primary
+UAE,0.20389745950194307,derived_proxy,"USD 19.87bn COO-backed exports / USD 97.5bn total India exports to UAE (May-2022..Feb-2025, approx. month weights)","PIB press release (COO count/value, secondary) + UN Comtrade",False
+AUS,0.84,official_stated_secondary,"Share of Indian export value using ECTA preference since implementation (Dept of Commerce, Aug 2025)",Business Standard / Tribune reporting of Dept of Commerce statement (secondary; primary PIB/Parliament reply not retrieved),False
