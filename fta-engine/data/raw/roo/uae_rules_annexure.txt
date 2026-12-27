@@ -1,0 +1,579 @@
+[भाग II—खण्ड 3(i)]                          भारत का रािपत्र : असाधारण                                        41
+35. Geographical scope.- These rules shall apply to the territory of the Parties, in accordance with their
+respective Constitutions, including their land territory, territorial waters, and the airspace above it and other
+maritime zones including the Exclusive Economic Zone and continental shelf over which the Parties have
+sovereignty, sovereign rights or exclusive jurisdiction, in accordance with their laws and regulations in
+force, and applicable rules of international law.
+                                                  Annexure-A
+                                   [see clause (b) of sub-rule (1) of rule 18]
+                                      Minimum Required Information
+1.       Name and Address of the producer/exporter/manufacturer:
+2.       Registration Number:
+3.       Country of origin:
+All cost and price figures are to be shown in U.S. dollars ($) / national currency of the exporting Party
+4. Export Product-wise general information:
+
+            S. No.            Description of the        Model/Brand          HS code        FOB/Ex Works
+                              good to be exported                                           value (please
+                                                                                            specify)
+
+
+
+
+5. Good - wise cost breakup information (to be furnished for each good listed in Para 4 above):
+
+        A            B         C        D         E       F        G         H          I       J       K       L
+
+      Sl. no.        Component/Input/materials/parts/produce-wise break-up
+        and
+     descripti   Descrip- Quanti- Unit Total     HS    Sup- Country Total                     Lab- Other       Pro-
+     on of the    tion of   ty and CIF    CIF Code plier’s of Origin value                    our over-         fit
+     exported     compo-     Unit Value Value (at      name    of the    of                   cost heads
+       good        nent,                    =    six-   and compone     non-                       costs
+                 materials,             (Quan digit address      nt,   origin
+                  inputs,                tity x level)      materials ating
+                  parts or                Unit               , inputs, Mater
+                 produce                value)               parts or    ial
+                                                             produce
+
+
+
+
+In column H, the entry shall be made to indicate the Country of Origin in terms of the Rules of Origin as
+one of the following:
+         (i)      India;
+         (ii)     United Arab Emirates; or
+         (iii)    non-originating materials.
+42                          THE GAZETTE OF INDIA : EXTRAORDINARY                            [PART II—SEC. 3(i)]
+
+6.      Calculation (Complete one)
+        (i)       Value of non-originating materials used in production as a percentage of FOB value or Ex-
+                  Works price; or
+        (ii)      Value of originating materials as a percentage of FOB value / Ex-Works price.
+7.      Description of the manufacturing process:
+DECLARATION
+I declare that the information provided by me as above is true and correct.
+I will permit, as and when required, inspection of our factory/product and undertake to maintain up-to-date
+costing records.
+Signature:
+Name:
+Title/Designation:
+                                           FOR OFFICIAL USE
+The particulars given above have been checked, verified by the records maintained by the
+applicant and found to be correct. On the strength of this evidence, the applicant is eligible to claim that the
+products have originated from ____________ as shown in serial number 3 above in terms of the provisions
+of Rules of Origin of the Agreement.
+Place and Date:
+Signature and Name of the Competent Authority with Official Seal (can be applied electronically)
+
+
+                                                 Annexure-B
+                                                  [see rule 3]
+                                           Product Specific Rules
+                                                   Rule 1
+                                                 Definitions
+For the purposes of this Annexure:
+(a)     “WO” means wholly obtained;
+(b)     “CC” means change to this chapter from any other chapter;
+(c)     “CTH” means change to this heading from any other heading;
+(d)     “CTSH” change to this subheading from any other subheading;
+(e)     “SO” means specific operations;
+(f)      “VA” means value addition as per sub-rule (2) of rule 3. The percentages are on an FOB basis.
+However, in the case that Ex Works price is the basis, the value addition shall be 5 percentage points lower.
+For example, 40 per cent. value addition on the basis of FOB value and 35 per cent. value addition on the
+basis of Ex-Works price.
+         Notwithstanding the above, in the case of products under HS 71, the value addition must be on the
+basis of FOB value;
+(g)     “Chapter” means a chapter of the HS;
+(f)     “Heading” means the first four digits in the tariff classification number under the HS; and
+(g)     “Sub heading” means the first six digits in the tariff classification number under the HS.
+[भाग II—खण्ड 3(i)]                      भारत का रािपत्र : असाधारण                                       43
+                                                    Rule 2
+                                                  Review
+Both Parties agree to review the Product Specific Rules (PSR) within two years of entry into force of these
+rules.
+                                                 TABLE 1
+                                    PRODUCT SPECIFIC RULES
+
+        No.    HS Code                         Description of Product              Product Specific Rule
+                                                                                          (PSR)
+   1.          Chapter 1            Live animals.                                           WO
+   2.          Chapter 2            Meat and edible meat offal.                             WO
+   3.          Chapter 3            Fish and crustaceans, molluscs and other                WO
+                                    aquatic invertebrates.
+   4.          Chapter 4            Dairy produce; birds’ eggs; natural honey;              WO
+                                    edible products of animal origin, not
+                                    elsewhere specified or included.
+   5.          Chapter 5            Products of animal origin, not elsewhere                WO
+                                    specified or included.
+   6.          Chapter 6            Live trees and other plants; bulbs, roots               WO
+                                    and the like; cut flowers and ornamental
+                                    foliage.
+   7.          Chapter 7            Edible vegetables and certain roots and                 WO
+                                    tubers.
+   8.          Ex Chapter 8         Edible fruit and nuts; peel of citrus fruits            WO
+                                    or melons.
+   9.           080132              -- Shelled (Cashew kernel)                            CTSH
+   10.         Chapter 9            Coffee, tea, maté and spices.                    CTSH + VA 40%
+   11.         Chapter 10           Cereals.                                                WO
+   12.         Chapter 11           Products of the milling industry; malt;           CTH + VA 40%
+                                    starches; insulin; wheat gluten.
+   13.         Chapter 12           Oil seeds and oleaginous fruits;                        WO
+                                    miscellaneous grains, seeds and fruit;
+                                    industrial or medicinal plants; straw and
+                                    fodder.
+   14.         Ex Chapter 13        Lac; natural gums, resins, gum-resins and               WO
+                                    oleoresins (for example, balsams)
+   15.         1302                 Vegetable saps and extracts                       CTH + VA 40%
+   16.         Chapter 14           Vegetable plaiting materials; vegetable                 WO
+                                    products not elsewhere specified or
+                                    included.
+   17.         Chapter 15           Animal or vegetable fats and oils and their      CTSH +VA 40%
+                                    cleavage products; prepared edible fats;
+                                    animal or vegetable waxes.
+44                       THE GAZETTE OF INDIA : EXTRAORDINARY                       [PART II—SEC. 3(i)]
+
+       No.   HS Code                     Description of Product                Product Specific Rule
+                                                                                      (PSR)
+     18.     Chapter 16         Preparations of meat, of fish or of               CTH+VA 40%
+                                crustaceans, molluscs or other aquatic
+                                invertebrates.
+
+     19.     Ex Chapter 17      Sugars and sugar confectionery.                        WO
+
+     20.     1701               Cane or beet sugar                               CTSH + VA 40%
+
+     21.     1702               Other sugars                                     CTSH + VA 40%
+
+     22.     1704               Sugar confectionery                               CTH + VA 40%
+
+     23.     Ex Chapter 18      Cocoa and cocoa preparations                           WO
+
+     24.     1803               Cocoa paste, whether or not defatted.            CTH + VA 40 %
+
+     25.     1804               Cocoa butter, fat and oil                        CTH + VA 40 %
+
+     26.     1805               Cocoa powder, not containing added sugar          CTH + VA 40%
+                                or other sweetening matter.
+
+     27.     1806               Chocolate and other food preparations            CTSH + VA 40%
+                                containing cocoa.
+
+     28.     Chapter 19         Preparations of cereals, flour, starch or         CTH + VA 40%
+                                milk; pastrycooks' products.
+
+     29.     Ex Chapter 20      Preparations of vegetables, fruit, nuts or        CC + VA 40 %
+                                other parts of plants.
+
+     30.     2007-2009          Jams, Fruit Jellies, Marmalades, fruit or         CTH +VA 40%
+                                nut    purees/pastes,       other fruit/nut
+                                preparations, fruit juices etc
+
+     31.     Chapter 21         Miscellaneous edible preparations.                CTH+ VA 40%
+
+     32.     Ex Chapter 22      Beverages, spirits and vinegar                         WO
+
+     33.     2201, 2202,        Non-alcoholic beverages and vinegar               CTH + VA 40%
+             Ex2206, 2209
+
+     34.     Ex 2207, Ex 2208   Undenatured ethyl alcohol for medical use         CTH + VA 40%
+
+     35.     Chapter 23         Residues and waste from the             food      CC + VA 40%
+                                industries; prepared animal fodder.
+
+     36.     2308,2309          Vegetable materials/ waste used as animal         CTH +VA 40%
+                                feed, preparations of a kind used in animal
+                                feeding
+
+     37.     Chapter 24         Tobacco and        manufactured      tobacco           WO
+                                substitutes.
+
+     38.     Chapter 25         Salt; sulphur; earths and stone; plastering      CTSH + VA 40%
+                                materials, lime and cement.
+
+     39.     Chapter 26         Ores, slag and ash.                              CTSH + VA 40%
+[भाग II—खण्ड 3(i)]                 भारत का रािपत्र : असाधारण                                     45
+
+     No.       HS Code                   Description of Product               Product Specific Rule
+                                                                                     (PSR)
+   40.         Chapter 27      Mineral fuels, mineral oils and products of      CTSH + VA 40%
+                               their distillation; bituminous substances;
+                               mineral waxes.
+   41.         Chapter 28      Inorganic chemicals; organic or inorganic        CTSH + VA 40%
+                               compounds of precious metals, of rare-
+                               earth metals, of radioactive elements or of
+                               isotopes.
+   42.         Chapter 29      Organic chemicals.                               CTSH + VA 40%
+   43.         Chapter 30      Pharmaceutical products.                         CTSH + VA 40%
+   44.         Chapter 31      Fertilisers.                                     CTSH + VA 40%
+   45.         Chapter 32      Tanning or dyeing extracts; tannins and          CTSH + VA 40%
+                               their derivatives; dyes, pigments and other
+                               colouring matter; paints and varnishes;
+                               putty and other mastics; inks.
+   46.         Chapter 33      Essential oils and resinoids; perfumery,         CTSH + VA 40%
+                               cosmetic or toilet preparations.
+   47.         Chapter 34      Soap, organic surface-active agents,             CTSH + VA 40 %
+                               washing       preparations,      lubricating
+                               preparations, artificial waxes, prepared
+                               waxes, polishing or scouring preparations,
+                               candles and similar articles, modelling
+                               pastes, "dental waxes" and dental
+                               preparations with a basis of plaster.
+   48.         Chapter 35      Albuminoidal       substances;     modified      CTSH + VA 40%
+                               starches; glues; enzymes.
+   49.         Chapter 36      Explosives;     pyrotechnic products;            CTSH + VA 40%
+                               matches; pyrophoric alloys; certain
+                               combustible preparations.
+   50.         Chapter 37      Photographic or cinematographic goods.           CTSH + VA 40%
+   51.         Chapter 38      Miscellaneous chemical products.                 CTSH + VA 40%
+   52.         Chapter 39      Plastics and articles thereof.                 CTSH + VA 40% VA
+   53.         Ex Chapter 40   Rubber and articles thereof.                     CTSH + VA 40%
+   54.         400110          - Natural rubber latex, whether or not pre-            WO
+                               vulcanised
+   55.         400121          -- Smoked sheets                                       WO
+   56.         400122          -- Technically specified natural rubber                WO
+                               (TSNR)
+   57.         400129          Other (Natural rubber, balata, gutta-                  WO
+                               percha, guayule, chicle and similar natural
+                               gums, in primary forms or in plates, sheets
+                               or strip, other than smoked sheets and
+                               TSNR)
+46                     THE GAZETTE OF INDIA : EXTRAORDINARY                      [PART II—SEC. 3(i)]
+
+       No.   HS Code                   Description of Product               Product Specific Rule
+                                                                                   (PSR)
+     58.     Chapter 41       Raw hides and skins (other than furskins)       CTSH + VA 40%
+                              and leather.
+     59.     Chapter 42       Articles of leather; saddlery and harness;       CTH + VA 40%
+                              travel goods, handbags and similar
+                              containers; articles of animal gut (other
+                              than silk worm gut).
+     60.     Chapter 43       Furskins and artificial fur; manufactures        CTH + VA 40%
+                              thereof.
+     61.     Chapter 44       Wood and articles        of wood; wood          CTSH + VA 40%
+                              charcoal.
+     62.     Chapter 45       Cork and articles of cork.                       CTH + VA 40%
+     63.     Chapter 46       Manufactures of straw, of esparto or of         CTSH + VA 40%
+                              other plaiting materials; basketware and
+                              wickerwork.
+     64.     Chapter 47       Pulp of wood or of other fibrous cellulosic     CTSH + VA 40%
+                              material; recovered (waste and scrap)
+                              paper or paperboard.
+     65.     Chapter 48       Paper and paperboard; articles of paper         CTSH + VA 40%
+                              pulp, of paper or of paperboard.
+     66.     Chapter 49       Printed books, newspapers, pictures and         CTSH + VA 40%
+                              other products of the printing industry;
+                              manuscripts, typescripts and plans.
+     67.     Chapter 50       Silk.                                           CTSH + VA 40%
+     68.     Chapter 51       Wool, fine or coarse animal hair; horsehair     CTSH + VA 40%
+                              yarn and woven fabric
+     69.     Ex Chapter 52    Cotton                                          CTSH + VA 40%
+     70.     5201             Cotton, not carded or combed.                         WO
+     71.     5202             Cotton waste (including yarn waste and                WO
+                              garnetted stock).
+     72.     5203             Cotton, carded or combed.                             WO
+     73.     5204             Cotton sewing thread, whether or not put              WO
+                              up for retail sale.
+     74.     Chapter 53       Other vegetable textile fibres; paper yarn      CTSH + VA 40%
+                              and woven fabrics of paper yarn
+     75.     Chapter 54       Man-made filaments                              CTSH + VA 40%
+     76.     Chapter 55       Man-made staple fibres                          CTSH + VA 40%
+     77.     Chapter 56       Wadding, felt and non wovens; special            CTH + VA 40%
+                              yarns; twine; cordage, ropes and cables
+                              and articles thereof
+     78.     Chapter 57       Carpets and other textile floor coverings        CTH + VA 40%
+[भाग II—खण्ड 3(i)]                 भारत का रािपत्र : असाधारण                                         47
+
+     No.       HS Code                  Description of Product                 Product Specific Rule
+                                                                                      (PSR)
+   79.         Chapter 58      Special woven fabrics; tufted textile              CTH + VA 40%
+                               fabrics; lace; tapestries; trimmings;
+                               embroidery
+   80.         Chapter 59      Impregnated, coated, covered or laminated          CTH + VA 40%
+                               textile fabrics; textile articles of a kind
+                               suitable for industrial use
+   81.         Chapter 60      Knitted or crocheted fabrics                       CTH + VA 40%
+   82.         Chapter 61      Articles of apparel and             clothing       CTH + VA 40%
+                               accessories, knitted or crocheted
+   83.         Chapter 62      Articles of apparel and clothing                   CTH + VA 40%
+                               accessories, not knitted or crocheted
+   84.         Chapter 63      Other made-up textile articles; sets; worn         CTH + VA 40%
+                               clothing and worn textile articles; rags
+   85.         Chapter 64      Footwear, gaiters and the like; parts of           CTH + VA 40%
+                               such articles
+   86.         Chapter 65      Headgear and parts thereof                         CTH + VA 40%
+   87.         Chapter 66      Umbrellas, sun umbrellas, walking-sticks,          CTSH + VA 40%
+                               seat-sticks, whips, riding-crops, and parts
+                               thereof
+   88.         Chapter 67      Prepared feathers and down and articles            CTSH + VA 40%
+                               made of feathers or of down; artificial
+                               flowers; articles of human hair
+   89.         Chapter 68      Articles of stone, plaster, cement, asbestos,      CTSH + VA 40%
+                               mica or similar materials
+   90.         Chapter 69      Ceramic products                                   CTSH + VA 40%
+   91.         Chapter 70      Glass and glassware                                CTSH + VA 40%
+   92.         Ex Chapter 71   Natural or cultured pearls, precious or            CTSH + VA 40%
+                               semi-precious stones, precious metals,
+                               metals clad with precious metal, and
+                               articles thereof; imitation jewellery; coin
+   93.         7102            Diamonds                                           CTSH + VA 6%
+   94.         7106            Silver unwrought, semi manufactured,             Certified United Arab
+                               powder                                            Emirates/India good
+                                                                                delivery silver bars in
+                                                                               different denominations
+   95.         710691          Unwrought silver                                   CTSH + 3% VA
+   96.         710692          Semi manufactured silver                           CTSH + 3%VA
+   97.         710812          Other unwrought forms of gold                   Certified United Arab
+                                                                                Emirates/ India good
+                                                                                delivery gold bars in
+                                                                               different denomination
+48                      THE GAZETTE OF INDIA : EXTRAORDINARY                        [PART II—SEC. 3(i)]
+
+       No.   HS Code                     Description of Product               Product Specific Rule
+                                                                                     (PSR)
+     98.     711011            Unwrought or powder form of platinum               CTSH + 3% VA
+
+     99.     711019            Platinum in other forms                            CTSH +3%VA
+
+     100.    Ex711311          Silver Filigree work (plain)                      CTSH + 3.5% VA
+
+     101.    Ex711311          Silver Jewellery set with gems (studded)           CTSH + 6%VA
+
+     102.    Ex711311          Other articles of silver jewellery (plain)         CTSH +6% VA
+
+     103.    Ex711311          Parts of plain silver jewellery                   CTSH + 3.5%VA
+
+     104.    Ex711319          Jewellery of gold unset                           CTSH + 3.5% VA
+
+     105.    Ex711319          Jewellery of gold set with pearls                  CTSH +6% VA
+
+     106.    Ex711319          Jewellery of gold set with diamonds                CTSH +7% VA
+
+     107.    Ex711319          Jewellery of gold set with precious and            CTSH + 6% VA
+                               semi- precious stones other than diamonds
+
+     108.    Ex711319          Jewellery of platinum unset                       CTSH + 3.5% VA
+
+     109.    Ex711319          Parts of plain gold jewellery                      CTSH +3.5%VA
+
+     110.    Ex711319          Articles of other precious metal                  CTSH + 3.5%VA
+
+     111.    Ex Chapter 72     Iron and steel                                    CTSH + VA 40%
+
+     112.    7206-7229         Iron & Steel                                     Melt and Pour in the
+                                                                                      Parties
+
+     113.    Chapter 73        Articles of iron or steel                         CTSH + VA 40%
+
+     114.    Ex Chapter 74     Copper and articles thereof                       CTSH + VA 40%
+
+     115.    740710            Bars, rods and profiles of refined copper      (Melt, cast and rolled) or
+                                                                                (CTSH + VA 40%)
+
+     116.    740811, 740819    Wire of refined copper                         (Melt, cast and rolled) or
+                                                                                (CTSH + VA 40%)
+
+     117.    Chapter 75        Nickel and articles thereof                       CTSH + VA 40%
+
+     118.    Chapter 76        Aluminium and articles thereof                    CTSH + VA 45%
+
+     119.    Chapter 78        Lead and articles thereof                         CTSH + VA 40%
+
+     120.    Chapter 79        Zinc and articles thereof                         CTSH + VA 40%
+
+     121.    Chapter 80        Tin and articles thereof                          CTSH + VA 40%
+
+     122.    Chapter 81        Other base metals; cermets; articles thereof      CTSH + VA 40%
+
+     123.    Chapter 82        Tools, implements, cutlery, spoons and            CTSH + VA 40%
+                               forks, of base metal; parts thereof of base
+                               metal
+[भाग II—खण्ड 3(i)]                 भारत का रािपत्र : असाधारण                                      49
+
+     No.       HS Code                  Description of Product                 Product Specific Rule
+                                                                                      (PSR)
+   124.        Chapter 83      Miscellaneous articles of base metal              CTSH + VA 40%
+   125.        Chapter 84      Nuclear reactors, boilers, machinery and           CTH + VA 40%
+                               mechanical appliances; parts thereof
+                               except for
+   126.        Chapter 85      Electrical machinery and equipment and             CTH + VA 40%
+                               parts thereof; sound recorders and
+                               reproducers, television image and sound
+                               recorders and reproducers, and parts and
+                               accessories of such articles
+   127.        Chapter 86      Railway or tramway locomotives, rolling-          CTSH + VA 40%
+                               stock and parts thereof; railway or
+                               tramway track fixtures and fittings and
+                               parts thereof; mechanical (including
+                               electro-mechanical) traffic signalling
+                               equipment of all kinds
+   128.        Ex Chapter 87   Vehicles other than railway or tramway             CTH + VA 45%
+                               rolling-stock, and parts and accessories
+                               thereof
+   129.        8716            Trailers and Semi-Trailers                        CTSH + VA 40%
+   130.        Chapter 88      Aircraft, spacecraft, and parts thereof           CTSH + VA 40%
+   131.        Chapter 89      Ships, boats and floating structures              CTSH + VA 40%
+   132.        Chapter 90      Optical, photographic, cinematographic,           CTSH + VA 40%
+                               measuring, checking, precision, medical or
+                               surgical instruments and apparatus; parts
+                               and accessories thereof
+   133.        Chapter 91      Clocks and watches and parts thereof              CTSH + VA 40%
+   134.        Chapter 92      Musical instruments; parts and accessories         CTH + VA 40%
+                               of such articles
+   135.        Chapter 93      Arms and ammunition;             parts    and      CTH + VA 40%
+                               accessories thereof
+   136.        Chapter 94      Furniture; bedding, mattresses, mattress           CTH + VA 40%
+                               supports, cushions and similar stuffed
+                               furnishings; lamps and lighting fittings,
+                               not elsewhere specified or included;
+                               illuminated signs, illuminated name-plates
+                               and the like; prefabricated buildings
+   137.        Chapter 95      Toys, games and sports requisites; parts           CTH + VA 40%
+                               and accessories thereof
+   138.        Chapter 96      Miscellaneous manufactured articles               CTSH + VA 40%
+   139.        Chapter 97      Works of art, collectors’ pieces and              CTSH + VA 40%
+                               antiques
+50                       THE GAZETTE OF INDIA : EXTRAORDINARY                       [PART II—SEC. 3(i)]
+
+                                            Annexure-C
+                                       [see clause (p) of rule 2]
+                           Issuing Authorities of the Government of India
+
+      No.                          Agency                                   Product Category
+ 1.         Export Inspection Council and Export Inspection All products
+            Agencies
+
+ 2.         Marine Products Export Development Authority and Marine products
+            regional offices
+
+ 3.         Development Commissioner, Handicraft and regional       Handicraft
+            offices
+
+ 4.         Spices Board                                            Spices and Cashewnuts
+
+ 5.         Coir Board                                              Coir and Coir products
+
+ 6.         Textile Committee and regional offices                  Textiles and Clothing
+
+ 7.         Central Silk Board and regional offices                 Silk products
+ 8.         MEPZ Special Economic Zone                              All products by Units in Madras
+                                                                    Special Economic Zone and Export
+                                                                    Oriented Units located within the
+                                                                    jurisdiction.
+
+ 9.         Kandla Special Economic zone                            All products manufactured by Units
+                                                                    in Kandla and Surat Special
+                                                                    Economic Zones and Export
+                                                                    Oriented Units located within the
+                                                                    respective jurisdiction
+
+ 10.        SEEPZ Special Economic Zone                             All products manufactured by Units
+                                                                    in SEEPZ Special Economic Zones
+                                                                    and Export Oriented Units located
+                                                                    within the respective jurisdiction.
+
+ 11.        Cochin Special Economic Zone                            All products manufactured by Units
+                                                                    in Cochin Special Economic Zone
+                                                                    and Export Oriented Units located
+                                                                    within the respective jurisdiction
+
+ 12.        NOIDA Special Economic Zone                             All products manufactured by Units
+                                                                    in Noida Special Economic Zone
+                                                                    and Export Oriented Units located
+                                                                    within the respective jurisdiction
+
+ 13.        Vishakhapatnam Special Economic Zone                    All products manufactured by Units
+                                                                    in     Vishakhapatnam      Special
+                                                                    Economic Zone and Export
+                                                                    Oriented Units located within the
+                                                                    respective jurisdiction
+
+ 14.        Falta Special Economic Zone                             All products manufactured by Units
+                                                                    in Falta Special Economic Zone
+                                                                    and Export Oriented Units located
+                                                                    within the respective jurisdiction
+[भाग II—खण्ड 3(i)]                        भारत का रािपत्र : असाधारण                                           51
+
+    No.                                 Agency                                      Product Category
+ 15.          Directorate General of Foreign Trade and regional            All products
+              offices
+
+ 16.          Tobacco Board                                                Tobacco and tobacco products
+
+ 17.          Agricultural and Processed Food Products Export              Agricultural Products
+              Development Authority (APEDA)
+
+
+
+
+                                                 Annexure-D
+                                           [see clause (p) of rule 2]
+                  Issuing Authorities of the Government of the United Arab Emirates
+    2. Ministry of Economy
+
+
+                                                 Annexure-E
+                                         [see sub-rule (1) of rule 15]
+              Format of the Certificate of Origin under the India-UAE Trade Agreement
+
+
+1. Exporter’s Name, Address, and           Certification No.                    Number of page
+   Country:
+
+
+2. Manufacturer’s Name, Address,                     AGREEMENT BETWEEN INDIA AND UAE
+   and Country:
+                                                               CERTIFICATE OF ORIGIN
+
+3. Importer’s or Consignee’s Name,
+   Address, and Country:
+
+
+4. Transport details
+
+
+5. Item number (as necessary); Marks       6. ORIGIN               7. Gross Weight          8. Invoice
+   and numbers; Number and kind of            criterion (see          or other                 number(s) and
+   packages; Description of good(s);          overleaf note)          Quantity                 date(s)
+   HS tariff classification number
+                                                 Cumulation
+
+
+9. Remarks:                                10. Third-Party Invoicing Name, Address, and Country
+ISSUED RETROSPECTIVELY
+
+11. Declaration by the exporter:           12. Certification
+I, the undersigned, declare that:          It is hereby certified, on the basis of control carried out, that the
+                                           declaration by the exporter is correct.
+- the above details and statement are
+true and accurate;                         Export Document Number:
+52                            THE GAZETTE OF INDIA : EXTRAORDINARY                                   [PART II—SEC. 3(i)]
+
+- the good(s) described above meet the         Issuing Authority:
+condition(s) required for the issuance
+                                               [Stamp]
+of this certificate; and
+                                               Place and Date:
+- the country of origin of the good(s)
+described above is:______                      Signature:
+Place and Date:
+Signature:
+Name (printed):
+Company:
+
+
+
+
+Overleaf Notes:
+The following origin criteria code should be inserted in Box 5:
+(i) WO for Wholly Obtained; or
+(ii) PSR for Product Specific Rules.
+                                                                                 [F. No. 15020/4/2021-ICD(CBEC)]
+                                                                                         KOMILA PUNIA, Dy. Secy.
+
+
+
+
+             Uploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064
+                               and Published by the Controller of Publications, Delhi-110054.
+

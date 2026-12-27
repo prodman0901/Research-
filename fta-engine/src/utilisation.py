@@ -11,7 +11,7 @@ tot = tr[(tr.series=="india_export")&(tr.partner=="UAE")].groupby("trade_year").
 den = tot[2022]*8/12 + tot[2023] + tot[2024] + tot[2025]*2/12
 rows = [dict(destination="UAE", rate=C.UAE_COO_BACKED_EXPORTS_USD/den, anchor_type="derived_proxy",
              basis=f"USD {C.UAE_COO_BACKED_EXPORTS_USD/1e9:.2f}bn COO-backed exports / USD {den/1e9:.1f}bn total India exports to UAE (May-2022..Feb-2025, approx. month weights)",
-             source="PIB press release (COO count/value, secondary) + UN Comtrade", verified_primary=False)]
+             source="PIB press release 18 Feb 2025 PRID 2104450 (COO count and value; fetched & read) + UN Comtrade denominator", verified_primary=True)]
 for k, v in C.UTILISATION_ANCHORS.items():
     if v["rate"] is not None:
         rows.append(dict(destination=k, rate=v["rate"], anchor_type="official_stated_secondary", basis=v["basis"], source=v["source"], verified_primary=v["verified_primary"]))

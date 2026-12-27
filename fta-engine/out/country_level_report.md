@@ -4,7 +4,19 @@ Trade year 2025. USD millions. *Theoretical = assumes origin-qualifying; not rea
 | Market | Exports | Tariff coverage | Pref-available exports | Gross (theoretical) | Net (low/base/high) | Realised (anchor-implied) | Uncaptured gross | Utilisation anchor |
 |---|---|---|---|---|---|---|---|---|
 | India-UAE CEPA | 38,666 | 98.5% | 29,027 | 1,345 | 1,316 / 1,273 / 1,200 | 274 | 1,071 | 20% (derived_proxy) |
-| India-Australia ECTA | 7,750 | 99.8% | 2,630 | 115 | 113 / 109 / 102 | 97 | 18 | 84% (official_stated_secondary) |
+| India-Australia ECTA | 7,750 | 99.8% | 2,630 | 110 | 107 / 103 / 96 | 92 | 18 | 84% (official_stated_secondary) |
+
+## By origin-rule class (rule text only; firm compliance unverified)
+
+| destination   | origin_class                         |   lines |   exports_usd_m |   gross_usd_m |   uncaptured_net_base_usd_m | reading                                                                                                  |
+|:--------------|:-------------------------------------|--------:|----------------:|--------------:|----------------------------:|:---------------------------------------------------------------------------------------------------------|
+| AUS           | ecta_general_rule_or_unretrieved_PSR |    3230 |          7735.5 |         109.5 |                        16.5 | ECTA Annex 4B not retrieved: general rule CTSH + 35% QVC applies to unlisted lines; listed lines unknown |
+| UAE           | tariff_shift_plus_VA(<=40%)          |    3520 |         24567.6 |         770.4 |                       578.9 | Standard manufactured goods: tariff shift + 40% value-add; depends on each firm's imported-input share   |
+| UAE           | tariff_shift_plus_low_VA(<=10%)      |       9 |          8965.4 |         437.8 |                       331.1 | Low hurdle: tariff shift + 3.5-7% value-add (gold jewellery, diamonds)                                   |
+| UAE           | tariff_shift_plus_VA(>40%)           |      97 |          1356.7 |          67.7 |                        51.2 | Higher hurdle: 45% value-add (vehicles, aluminium)                                                       |
+| UAE           | wholly_obtained                      |     296 |          2596.7 |          46.4 |                        34.8 | Raw/agri goods: qualify if grown/produced in India                                                       |
+| UAE           | special_process                      |     123 |           546.7 |          19.6 |                        14.7 | Certified bars / melt-and-pour rules                                                                     |
+| UAE           | tariff_shift_only                    |       1 |            71.7 |           3.6 |                         2.7 | Tariff shift only                                                                                        |
 
 ## National (pilot markets)
 
@@ -15,11 +27,11 @@ Trade year 2025. USD millions. *Theoretical = assumes origin-qualifying; not rea
 | tariff_coverage_pct          |       98.76 |                        98.52 |
 | pref_available_exports_usd_m |    31656.6  |                     16278.9  |
 | baseline_duty_usd_m          |     1947.63 |                      1178.74 |
-| gross_savings_usd_m          |     1460.68 |                       691.79 |
-| net_low_usd_m                |     1429.02 |                       675.51 |
-| net_base_usd_m               |     1381.54 |                       651.1  |
-| net_high_usd_m               |     1302.39 |                       610.4  |
-| realised_gross_anchor_usd_m  |      371.15 |                       205.96 |
-| uncaptured_gross_usd_m       |     1089.53 |                       485.83 |
-| uncaptured_net_base_usd_m    |     1030.71 |                       457.19 |
-| avg_tariff_diff_pp           |        3.19 |                         2.58 |
+| gross_savings_usd_m          |     1454.96 |                       686.08 |
+| net_low_usd_m                |     1423.3  |                       669.8  |
+| net_base_usd_m               |     1375.82 |                       645.38 |
+| net_high_usd_m               |     1296.68 |                       604.68 |
+| realised_gross_anchor_usd_m  |      366.35 |                       201.16 |
+| uncaptured_gross_usd_m       |     1088.61 |                       484.92 |
+| uncaptured_net_base_usd_m    |     1029.79 |                       456.28 |
+| avg_tariff_diff_pp           |        3.17 |                         2.56 |

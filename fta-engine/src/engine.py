@@ -39,10 +39,15 @@ def build_tariffs(year):
     a["mfn_rate_pct"] = lead[0].map(lambda x: 0.0 if x == "Free" else (float(x[:-1]) if isinstance(x, str) else np.nan))
     compound = a.rate_text.str.contains(r"\$|/kg|/L|per ", regex=True, na=False)
     a.loc[compound, "mfn_rate_pct"] = np.nan
-    a["pref_rate_pct"] = np.where(a.mfn_rate_pct.notna(), 0.0, np.nan)   # ECTA: Australia duty-free on Indian originating goods (see assumptions)
-    a["offer_code"] = "ECTA-0"; a["tariff_flag"] = np.where(compound, "specific_or_compound_duty_needs_manual", "ok")
+    e10 = pd.read_csv(os.path.join(CLEAN, "au_ecta_exceptions.csv"), dtype=str)
+    e10["adv"] = e10.ecta_rate_text.str.extract(r"^\s*([\d.]+)%\s*$")[0].astype(float)      # purely ad-valorem exception rates are valued; specific duties stay flagged
+    adv = dict(zip(e10.hs8, e10.adv)); in10a = a.hs8.isin(set(e10.hs8)) & ~a.hs8.map(lambda h: adv.get(h, np.nan) == adv.get(h, np.nan))
+    a["pref_rate_pct"] = np.where(a.mfn_rate_pct.notna() & ~a.hs8.isin(set(e10.hs8)), 0.0, a.hs8.map(adv))   # Schedule 10A: Free except listed lines
+    in10a = a.hs8.isin(set(e10.hs8)) & a.pref_rate_pct.isna()
+    a.loc[in10a, "mfn_rate_pct"] = np.nan
+    a["offer_code"] = np.where(in10a, "ECTA-10A-specific", "ECTA-Free"); a["tariff_flag"] = np.where(in10a, "ecta_specific_duty_needs_manual", np.where(compound, "specific_or_compound_duty_needs_manual", "ok"))
     a["destination"] = "AUS"; a["agreement"] = "India-Australia ECTA"
-    a["pref_basis"] = "Australia eliminated duty on Indian originating goods from 29 Dec 2022 (Indian Commerce Ministry: 100% of lines; line-level schedule not machine-verified)"
+    a["pref_basis"] = "ABF Customs Tariff Schedule 10A (Indian originating goods): all rates Free except listed alcohol subheadings"
     a["mfn_source"] = "ABF Customs Tariff Schedule 3 general rate (current at retrieval; India may also qualify for 'DC' developing-country rates on some lines - not applied)"
     a["source_url"] = a.source_url
     t.append(a[["destination","agreement","hs8","hs6","description","mfn_rate_pct","pref_rate_pct","offer_code","tariff_flag","pref_basis","mfn_source","source_url","retrieved_at"]])
@@ -83,7 +88,12 @@ def run(year=None):
     m["baseline_duty_usd"] = m.duty_base_usd * m.mfn_rate_pct / 100                 # A
     m["preferential_duty_usd"] = m.duty_base_usd * m.pref_rate_pct / 100            # B
     m["gross_tariff_opportunity_usd"] = m.baseline_duty_usd - m.preferential_duty_usd   # C (theoretical, if 100% of the line qualifies)
-    m["origin_eligibility"] = "UNVERIFIED (product-specific origin rules not applied; see assumptions)"   # D
+    import origin
+    oc = origin.build(m); m = m.merge(oc[["destination", "hs6", "rule_text", "rule_level", "va_min", "va_max", "origin_class", "origin_source"]].rename(columns={"rule_text": "origin_rule_text"}), on=["destination", "hs6"], how="left")
+    m["origin_eligibility"] = "RULE_KNOWN_FIRM_COMPLIANCE_UNVERIFIED"   # D: rule text mapped; whether a given exporter meets it is not observable
+    m.loc[m.origin_class.isin(["unknown", "ecta_general_rule_or_unretrieved_PSR"]), "origin_eligibility"] = "RULE_NOT_FULLY_KNOWN"
+    # product-level utilisation overrides (optional manual file) take precedence over national anchors
+    mu = os.path.join(MANUAL, "utilisation_by_hs.csv")
     for k, pct in C.COMPLIANCE_COST_PCT_SCENARIOS.items():                          # E/F: cost only where there is a saving to claim
         cost = np.where(m.gross_tariff_opportunity_usd > 0, m.value_usd * pct / 100, 0.0)
         m[f"compliance_cost_{k}_usd"] = cost
@@ -96,6 +106,12 @@ def run(year=None):
     ua = pd.read_csv(os.path.join(CLEAN, "utilisation_anchors.csv"))
     m["realised_rate_anchor"] = m.destination.map(dict(zip(ua.destination, ua.rate)))
     m["realised_anchor_type"] = m.destination.map(dict(zip(ua.destination, ua.anchor_type)))
+    m["realised_anchor_source"] = "national anchor"
+    if os.path.exists(mu):
+        o = pd.read_csv(mu, dtype={"hs6": str}); o = o.dropna(subset=["rate"])
+        if len(o):
+            m = m.merge(o[["destination", "hs6", "rate", "source"]].rename(columns={"rate": "_r", "source": "_s"}), on=["destination", "hs6"], how="left")
+            hit = m._r.notna(); m.loc[hit, "realised_rate_anchor"] = m.loc[hit, "_r"]; m.loc[hit, "realised_anchor_type"] = "product_level_manual"; m.loc[hit, "realised_anchor_source"] = m.loc[hit, "_s"]; m = m.drop(columns=["_r", "_s"])
     m["realised_gross_usd"] = m.gross_tariff_opportunity_usd * m.realised_rate_anchor           # share of eligible trade assumed to follow national average (flagged)
     m["uncaptured_gross_usd"] = m.gross_tariff_opportunity_usd * (1 - m.realised_rate_anchor)
     m["uncaptured_net_base_usd"] = np.where(m.gross_tariff_opportunity_usd > 0, m.uncaptured_gross_usd - m.value_usd * (1 - m.realised_rate_anchor) * C.COMPLIANCE_COST_PCT_SCENARIOS[C.BASE_SCENARIO] / 100, 0)

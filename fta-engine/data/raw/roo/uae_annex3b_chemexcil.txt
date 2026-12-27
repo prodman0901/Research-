@@ -1,0 +1,395 @@
+                                     ANNEX 38
+                            Product Specific Rules
+                           (Referred to in Chapter 3)
+                                        Rule 1
+                                      Definitions
+For the purposes of this Annex.
+
+'6V\rO" means wholly obtained;
+
+'rCC" means change to this chapter from any other chapter;
+"CTH" means change to this heading from any other heading;
+"CTSH" change to this subheading from any other subheading;
+r'SO" means specific operations;
+r(VA" means value addition as per paragraph
+                                                2 of Article 3.2 (Origin Criteria). The
+percentages are on an FOB basis. However, in the case that Ex Works price is the
+basis, the value addition shall be 5 percentage points lower. For example, 40% value
+addition on the basis of FOB value and 35% value addition on the basis of Ex Works
+price.
+
+Notwithstanding the above, in the case of products under HS 71 , the value addition
+must be on the basis of FOB value;
+
+"Chapter" means a chapter of the Harmonised System;
+"Heading" means the first four digits in the tariff classification number underthe HS;
+and
+
+"Sub heading" means the first six digits in the tariff ctassification number under the
+HS.
+
+                                       Rule 2
+                                       Review
+
+Both Parties agree to review the PSRs within two (2) years of entry into force of this
+Agreement.
+
+
+
+TABLE 1: PRODUCT-SPECIFIC RULES
+
+ HS Code                   Description of Product                Product Specific
+                                                                    Rule (PSR)
+ Chapter 1         Live animals.                                        WO
+ Chapter 2         Meat and edible meat offal.                          WO
+
+
+
+                                      Annex 3B-1
+HS Code                    Description of Product              Product Specific
+                                                                  Rule (PSR)
+Chapter 3       Fish and crustaceans, molluscs and                   WO
+                other aquatic invertebrates.
+Chapter 4       Dairy produce; birds'eggs; natural                   WO
+                honey; edible products of animal origin,
+                not elsewhere specified or included.
+Chapter 5       Products of animal origin, not elsewhere             WO
+                specified or included.
+Chapter 6       Live trees and other plants; bulbs, roots            WO
+                and the like; cut flowers and ornamental
+                foliage.
+Chapter 7       Edible vegetables and certain roots and              WO
+                tubers.
+Ex Chapter 8    Edible fruit and nuts; peel of citrus fruits         WO
+                or melons.
+0801 32         -- Shelled (Cashew kernel)                          CTSH
+Chapter 9       Coffee, tea, mate and spices.                  CTSH + VA 40%
+Chapter 10      Cereals.                                             WO
+Chapter 11      Products of the milling industry; malt;        CTH + VA 40%
+                starches; insulin; wheat gluten.
+Chapter 12      Oil seeds and oleaginous fruits;                     WO
+                miscellaneous grains, seeds and fruit;
+                industrial or medicinal plants; straw and
+                fodder.
+Ex Chapter 13   Lac; natural gums, resins, gum-resins                WO
+                and oleoresins (for example, balsams)
+1302            Vegetable saps and extracts                    CTH + VA 40%
+Chapter 14      Vegetable plaiting materials; vegetable             WO
+                products not elsewhere specified or
+                included.
+Chapter 15      Animal or vegetable fats and oils and          CTSH +VA 4Oo/o
+                their cleavage products; prepared edible
+                fats; animal or vcEetable viaxes.
+Chapter 16      Preparations of meat, of fish or of             CTH+VA 40o/o
+                crustaceans, molluscs or other aquatic
+                invertebrates.
+Ex Chapter 17   Sugars and sugar confectionery.                     WO
+
+
+
+
+                                    Annex 3B-2
+HS Code                  Description of Product              Product Specific
+                                                                Rule (PSR)
+1701            Cane or beet sugar                           CTSH + VA 40%
+1702            Other sugars                                 CTSH + VA 40%
+1704            Sugar confectionery                           CTH + VA 40%
+Ex Chapter 18   Cocoa and cocoa preparations                       WO
+1   803         Cocoa paste, whether or not defatted.        CTH+VA40%
+1804            Cocoa butter, fat and oil                    CTH + VA 40 o/o
+1   805         Cocoa powder, not containing added           CTH + VA 40o/o
+                sugar or other sweetening matter.
+1   806         Chocolate and other food preparations        CTSH + VA 40%
+                containing cocoa.
+Chapter 19      Preparations of cereals, flour, starch or    CTH + VA 40%
+                milk; pastrycooks' products.
+Ex Chapter 20   Preparations of vegetables, fruit, nuts or    CC+VA40%
+                other parts of plants.
+2007-2009       Jams, Fruit Jellies, Marmalades, fruit or     CTH +VA 40%
+                nut purees/pastes, other fruit/nut
+                preparations, fruit juices etc
+
+Chapter 21      Miscellaneous edible preparations.            CTH+ VA 40%
+Ex Chapter 22   Beverages, spirits and vinegar                     WO
+2201,2202,      Non-alcoholic beverages and vinegar          CTH + VA 40o/o
+Ex2206,2209
+Ex2207, Ex      Undenatured ethyl alcohol for medical        CTH + VA 40%
+2208            USE
+
+Chapter 23      Residues and waste from the food              CC + VA 40%
+                industries; prepared animal fodder.
+2308,2309       Vegetable materials/ waste used as            CTH +VA 40%
+                animal feed, preparations of a kind used
+                in animal feeding
+Chapter 24      Tobacco and manufactured tobacco                  WO
+                substitutes.
+Chapter 25      Salt; sulphur; earths and stone;             CTSH + VA 40%
+                plastering materials, lime and cement.
+Chapter 26      Ores, slag and ash.                          CTSH + VA 40%
+Chapter 27      Mineral fuels, mineral oils and products     CTSH + VA 40%
+
+
+
+                                    Annex 3B-3
+HS Gode                  Description of Product              Product Specific
+                                                                Rule (PSR)
+                of their distillation; bituminous
+                substances; mineral waxes.
+Chapter 28      lnorganic chemicals; organic or              CTSH + VA 40%
+                inorganic compounds of precious
+                metals, of rare-earth metals, of
+                radioactive elements or of isotopes.
+Chapter 29      Organic chemicals.                           CTSH + VA 40%
+Chapter 30      Pharmaceutica I prod ucts.                   CTSH + VA 40%
+Chapter 31      Fertilisers.                                 CTSH + VA 40%
+Chapter 32      Tanning or dyeing extracts; tannins and      CTSH + VA 40%
+                their derivatives; dyes, pigments and
+                other colouring matter; paints and
+                varnishes; putty and other mastics; inks.
+Chapter 33      Essential oils and resinoids; perfumery,     CTSH + VA 40%
+                cosmetic or toilet preparations.
+Chapter 34      Soap, organic surface-active agents,         CTSH + VA 40 %
+                washing preparations, lubricating
+                preparations, artificial waxes, prepared
+                waxes, polishing or scouring
+                preparations, candles and similar
+                articles, modelling pastes, "dental
+                waxes" and dental preparations with a
+                basis of plaster.
+Chapter 35      Albuminoida! substances; modified            CTSH + VA 40%
+                starches; glues; enzymes.
+Chapter 36      Explosives; pyrotechnic products;            CTSH + VA 40%
+                matches; pyrophoric alloys; certain
+                com busti ble prepa rations.
+
+Chapter 37      Photographic or cinematographic goods.       CTSH + VA 40%
+Chapter 38      Miscellaneous chemical products.             CTSH + VA 40%
+Chapter 39      Plastics and articles thereof.              CTSH + VA 4O%VA
+Ex Chapter 40   Rubber and articles thereof.                 CTSH + VA 40%
+4001 1 0        - Natural rubber latex, whether or not            WO
+                pre-vulcanised
+400121          -- Smoked sheets                                  WO
+400122            Technically specified natural rubber            WO
+                (TSNR)
+
+
+
+                                    Annex 3B-4
+HS Code                  Description of Product              Product Specific
+                                                                Rule (PSR)
+400129          Other (Natural rubber, balata, gutta-              WO
+                percha, guayule, chicle and similar
+                natural gums, in primary forms or in
+                plates, sheets or strip, other than
+                smoked sheets and TSNR)
+Chapter 41      Raw hides and skins (other than              CTSH + VA 40%
+                furskins) and leather.
+Chapter 42      Articles of Ieather; sadd Iery and            CTH + VA 40%
+                harness; travel goods, handbags and
+                similar containers; articles of animal gut
+                (other than silk worm gut).
+Chapter 43      Furskins and artificial fur; manufactures    CTH + VA 40%
+                thereof.
+Chapter 44      Wood and articles of wood; wood              CTSH + VA 40%
+                charcoal.
+Chapter 45      Cork and articles of cork.                   CTH + VA 40%
+Chapter 46      Manufactures of straw, of esparto or of      CTSH + VA 40%
+                other plaiting materials; basketware and
+                wickenruork.
+
+Chapter 47      Pulp of wood or of other fibrous             CTSH + VA 40%
+                cellulosic material; recovered (waste
+                and scrap) paper or paperboard.
+Chapter 48      Paper and paperboard; articles of paper      CTSH + VA 40%
+                pulp, of paper or of paperboard.
+
+Chapter 49      Printed books, newspapers, pictures          CTSH + VA 40%
+                and other products of the printing
+                industry; manuscripts, typescripts and
+                plans.
+
+Chapter 50      sitk.                                        CTSH + VA 40%
+Chapter 51      Woo!, fine or coarse animal hair;            CTSH + VA 40%
+                horsehair yarn and woven fabric
+Ex Chapter 52   Cotton                                       CTSH + VA 40o/o
+5201            Cotton, not carded or combed.                      WO
+5202            Cotton waste (including yarn waste and             WO
+                garnetted stock).
+5203            Cotton, carded or combed.                          WO
+5204            Cotton sewing thread, whether or not               WO
+
+
+                                   Annex 3B-5
+                                                                     I
+
+
+
+
+HS Code
+
+
+
+
+Chapter 53
+                      Description of Product
+
+             put up for retail sale.
+
+             Other vegetable textile fibres; paper
+             yarn and woven fabrics of paper yarn
+                                                           Product Specific
+                                                              Rule (PSR)
+
+
+                                                           CTSH + VA 40%
+                                                                              l
+Chapter 54   Man-made filaments                            CTSH + VA 40%
+
+Chapter 55   Man-made staple fibres                        CTSH + VA 40%
+Chapter 56   Wadding, felt and non wovens; special          CTH + VA 40%
+             yarns; twine; cordage, ropes and cables
+             and articles thereof
+Chapter 57   Carpets and other textile floor coverings      CTH + VA 40%
+Chapter 58   Special woven fabrics; tufted textile         CTH + VA 40%
+             fabrics; lace; tapestries; trimmings;
+             embroidery
+Chapter 59   lmpregnated, coated , covered or              CTH + VA 40o/o
+             laminated textile fabrics; textile articles
+             of a kind suitable for industrial use
+Chapter 60   Knitted or crocheted fabrics                  CTH + VA 40%
+Chapter 61   Articles of apparel and clothing              CTH + VA 40o/o
+             accessories, knitted or crocheted
+Chapter 62   Articles of appare! and clothing              CTH + VA 40%
+             accessories, not knitted or crocheted
+Chapter 63   Other made-up textile articles; sets;         CTH + VA 40%
+             worn clothing and worn textile articles;
+             rags
+
+Chapter 64   Footwear, gaiters and the like; parts of      CT!-l + VA 40%
+             such articles
+Chapter 65   Headgear and parts thereof                    CTH + VA 40%
+Chapter 66   Umbrellas, sun umbrellas, walking-            CTSH + VA 40%
+             sticks, seat-sticks, whips, riding-crops,
+             and parts thereof
+Chapter 67   Prepared feathers and down and articles       CTSH + VA 40%
+             made of feathers or of down; artificial
+             flowers; articles of human hair
+Chapter 68   Articles of stone, plaster, cement,           CTSH + VA 40%
+             asbestos, mica or similar materials
+Chapter 69   Ceramic products                              CTSH + VA 40%
+Chapter 70   Glass and glassware                           CTSH + VA 40o/o
+
+
+                                  Annex 38-6
+HS Code                  Description of Product                Product Specific
+                                                                  Rule (PSR)
+Ex Chapter 71   Natural or cultured pearls, precious or        CTSH + VA 40%
+                semi-precious stones, precious metals,
+                metals clad with precious metal, and
+                articles thereof; imitation jewellery; coin
+7 102           Diamonds                                        CTSH + VA 6%
+7 106           Silver unwrought, semi manufactured,          Certified UAE/India
+                powder                                        good delivery silver
+                                                                bars in different
+                                                                denominations
+71 0691         Unwrought silver                                CTSH + 3% VA
+7 10692         Semi manufactured silver                        CTSH + 3%VA
+7 10812         Other unwrought forms of gold                 Certified UAE/ lndia
+                                                              good delivery gold
+                                                               bars in different
+                                                                denomination
+711011          Unwrought or powder form of platinum            CTSH + 3% VA
+7 1 1019        Platinum in other forms                         CTSH +3%VA
+Ex711311        Silver Filigree work (plain)                   CTSH + 3.5% VA
+Ex711311        Silver Jewellery set with gems (studded)        CTSH + 6%VA
+Ex711311        Other articles of silver jewellery (plain)      CTSH +6% VA
+Ex711311        Parts of plain silver jewellery                CTSH + 3.5%VA
+Ex711319        Jewellery of gold unset                        CTSH + 3.5% VA
+Ex711319        Jewellery of gold set with pearls               CTSH +6% VA
+Ex711319        Jewellery of gold set with diamonds             CTSH +7%VA
+Ex711319        Jewellery of gold set with precious and         CTSH + 6% VA
+                semi- precious stones other than
+                diamonds
+Ex711319        Jewellery of platinum unset                    CTSH + 3.5% VA
+Ex711319        Parts of plain gold jewellery                  CTSH +3.5%VA
+Ex711319        Articles of other precious metal               CTSH + 3 s%VA
+Ex Chapter 72   lron and steel                                 CTSH + VA 40%
+7206-7229       lron & Steel                                  Melt and Pour in the
+                                                                    Parties
+Chapter 73      Articles of iron or steel                      CTSH + VA 40o/o
+
+
+                                     Annex 3B-7
+HS Code                   Description of Product              Product Specific
+                                                                 Rule (PSR)
+Ex Chapter 74   Copper and articles thereof                   CTSH + VA 40%
+7 407 10        Bars, rods and profiles of refined copper   (Melt, cast and rolled)
+                                                            or (CTSH + VA 40%)
+740811,         Wire of refined copper                      (Melt, cast and rolled)
+740819                                                      or (CTSH + VA 40%)
+Chapter 75      Nickel and articles thereof                   CTSH + VA 40%
+Chapter 76      Aluminium and articles thereof                CTSH + VA 45%
+Chapter 78      Lead and articles thereof                     CTSH + VA 40%
+Chapter 79      Zinc and articles thereof                     CTSH + VA 40%
+Chapter 80      Tin and articles thereof                      CTSH + VA 40%
+Chapter 81      Other base metals; cermets; articles          CTSH + VA 40%
+                thereof
+Chapter 82      Tools, implements, cutlery, spoons and        CTSH + VA 40%
+                forks, of base meta!; parts thereof of
+                base metal
+Chapter 83      Miscellaneous articles of base metal          CTSH + VA 40%
+Chapter 84      Nuclear reactors, boilers, machinery and       CTH + VA 40%
+                mechanical appliances; parts thereof
+                except for
+Chapter 85      Electrical machinery and equipment and         CTH + VA 40%
+                parts thereof; sound recorders and
+                reproducers, television image and sound
+                recorders and reproducers, and parts
+                and accessories of such afticles
+Chapter 86      Railway or tramway locomotives, rolling-      CTSH + VA 40%
+                stock and parts thereof; railway or
+                tramway track fixtures and fittings and
+                parts thereof; mechanical (including
+                electro-mechanical) traffic signalling
+                equipment of all kinds
+Ex Chapter 87   Vehicles other than railway or tramway        CTH + VA 45%
+                rolling siock, and parts anci accessories
+                thereof
+87 16           Trailers and Semi-Trailers                    CTSH + VA 40Yo
+Chapter 88      Aircraft, spacecraft, and parts thereof       CTSH + VA 40%
+Chapter 89      Ships, boats and floating structures          CTSH + VA 40o/o
+
+
+
+                                   Annex 3B-B
+HS Code                 Description of Product           Product Specific
+                                                            Rule (PSR)
+Chapter 90   Optical, photographic, cinematographic,     CTSH + VA 40%
+             measuring, checking, precision, medical
+             or surgica! instruments and apparatus;
+             parts and accessories thereof
+
+Chapter 91   Clocks and watches and parts thereof        CTSH + VA 40%
+Chapter 92   Musical instruments; parts and              CTH + VA 40o/o
+             accessories of such articles
+Chapter 93   Arms and ammunition; parts and              CTH + VA 40%
+             accessories thereof
+Chapter 94   Furniture; bedding, mattresses, mattress    CTH + VA 40o/o
+             supports, cushions and similar stuffed
+             furnishings; lamps and lighting fittings,
+             not elsewhere specified or included;
+             illuminated signs, illuminated name-
+             plates and the like; prefabricated
+             build ings
+
+Chapter 95   Toys, games and sports requisites; parts    CTH + VA 40%
+             and accessories thereof
+Chapter 96   Miscel la neous manufactu red articles      CTSH + VA 40%
+Chapter 97   Works of art, collectors' pieces and        CTSH + VA 40%
+             antiques
+
+
+
+
+                                 Annex 3B-9
+

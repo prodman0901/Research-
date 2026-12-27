@@ -55,4 +55,14 @@ def main():
     df["retrieved_at"] = now()
     df.to_csv(os.path.join(CLEAN, "au_mfn_tariff.csv"), index=False)
     print(len(df), "AU tariff lines;", int(df.needs_manual_review.sum()), "non-ad-valorem flagged")
-main()
+def sched10a():
+    """Schedule 10A (Indian originating goods): official ECTA preferential rates. 'Except for the subheadings in the table, all rates are Free.'"""
+    import pandas as pd
+    u = S3.replace("schedule-3", "schedule-10a"); h = cached_get(u, os.path.join(RAW, "abf"))
+    if not h: return
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", " ", h.decode("utf8", "ignore"), flags=re.S)
+    note = re.search(r"Except for the subheadings[^<]{0,80}", t); p = T(); p.feed(t); rows = []
+    for r in p.rows:
+        if len(r) >= 4 and re.fullmatch(r"\d{4}\.\d{2}\.\d{2}", r[1].replace(" ", "")): rows.append(dict(hs8=r[1].replace(".", "").replace(" ", ""), ecta_rate_text=r[3], source_url=u, retrieved_at=now(), schedule_note=note.group(0) if note else ""))
+    pd.DataFrame(rows).to_csv(os.path.join(CLEAN, "au_ecta_exceptions.csv"), index=False); print(len(rows), "ECTA non-free lines (Schedule 10A)")
+main(); sched10a()

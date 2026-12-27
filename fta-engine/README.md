@@ -24,5 +24,10 @@ gross = value x (MFN% - pref%) | **theoretical** (assumes the goods qualify; ori
 UAE CEPA in force 1 May 2022; Australia ECTA in force 29 Dec 2022; UK CETA in force **15 Jul 2026** (not applicable to 2025 trade); EU FTA **signed 16 Dec 2026, not in force** - excluded.
 
 ## Not accessible from the build environment / manual upload slots
-- WITS (Cloudflare bot block), ITC MacMap (registration), WTO TTD (API key), ITC TradeMap (login), DGCI&S shipment data, destination customs preferential-claim statistics: **drop CSV exports into `data/manual/`** (see `data/manual/hs_concordance.csv` for the format of a manual bridge file). Product-level utilisation and rules-of-origin parsing are the two biggest gaps - see `out/data_quality_report.md`.
+- WITS (Cloudflare bot block), ITC MacMap (registration), WTO TTD (API key), ITC TradeMap (login), DGCI&S shipment data, destination customs preferential-claim statistics: **drop CSV exports into `data/manual/`** (see `data/manual/hs_concordance.csv` for the format of a manual bridge file). Product-level utilisation (not published) is the biggest remaining gap; put any found in `data/manual/utilisation_by_hs.csv` (destination,hs6,rate,source,source_url) and it overrides the national anchor per line. ECTA Annex 4B (product-specific origin rules) could not be retrieved (dfat.gov.au unreachable): add it to `data/raw/roo/` and extend `src/origin.py`.
+
+## Added in v2
+- `src/parse_uae_psr.py`: UAE CEPA product-specific rules (official Annexure-B) -> `data/clean/uae_psr.csv`; `src/origin.py` classifies each HS6 by rule hurdle (tariff shift / value-add %), reported in `out/` as `Origin_rules`.
+- Australia preference now verified from ABF Schedule 10A (Free except 260 listed lines; ad-valorem ones valued).
+- UAE utilisation numerator verified at PIB release 18 Feb 2025.
 - Credentials needed: `COMTRADE_KEY` only (free). Optional: WTO API key, MacMap login.

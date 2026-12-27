@@ -4,10 +4,14 @@ check,passed,detail
 UAE 10-year phase-out lines = 180 (official FAQ),True,parsed 180
 UAE tariff-reduction lines = 35 (official FAQ),True,parsed 35
 UAE phase-out is non-increasing across years (A/C/D/E),True,monotone check
+UAE PSR: >=138 of 139 official table entries parsed,True,138 entries
+UAE PSR: gold jewellery 7113 VA thresholds 3.5/6/7% present,True,
+AU Schedule 10A: exception list is a small minority of tariff lines (<5%) and has rates,True,"260 lines of ~6,700"
 "Australia tariff lines parsed (>6,000)",True,6707 lines
 gross = baseline - preferential (identity),True,
 net(base) = gross - cost (identity),True,
 no negative gross opportunity,True,min 0.00
 no duplicate destination+HS6 rows (no double count),True,
+every gross>0 line has an origin class,True,
 pref rate never above MFN,True,
 12 random UAE lines re-found in source PDF text with same base rate,True,12/12
