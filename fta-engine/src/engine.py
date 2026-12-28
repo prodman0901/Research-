@@ -91,7 +91,7 @@ def run(year=None):
     import origin
     oc = origin.build(m); m = m.merge(oc[["destination", "hs6", "rule_text", "rule_level", "va_min", "va_max", "origin_class", "origin_source"]].rename(columns={"rule_text": "origin_rule_text"}), on=["destination", "hs6"], how="left")
     m["origin_eligibility"] = "RULE_KNOWN_FIRM_COMPLIANCE_UNVERIFIED"   # D: rule text mapped; whether a given exporter meets it is not observable
-    m.loc[m.origin_class.isin(["unknown", "ecta_general_rule_or_unretrieved_PSR"]), "origin_eligibility"] = "RULE_NOT_FULLY_KNOWN"
+    m.loc[m.origin_class.isin(["unknown"]), "origin_eligibility"] = "RULE_NOT_FULLY_KNOWN"
     # product-level utilisation overrides (optional manual file) take precedence over national anchors
     mu = os.path.join(MANUAL, "utilisation_by_hs.csv")
     for k, pct in C.COMPLIANCE_COST_PCT_SCENARIOS.items():                          # E/F: cost only where there is a saving to claim

@@ -8,15 +8,18 @@ Trade year 2025. USD millions. *Theoretical = assumes origin-qualifying; not rea
 
 ## By origin-rule class (rule text only; firm compliance unverified)
 
-| destination   | origin_class                         |   lines |   exports_usd_m |   gross_usd_m |   uncaptured_net_base_usd_m | reading                                                                                                  |
-|:--------------|:-------------------------------------|--------:|----------------:|--------------:|----------------------------:|:---------------------------------------------------------------------------------------------------------|
-| AUS           | ecta_general_rule_or_unretrieved_PSR |    3230 |          7735.5 |         109.5 |                        16.5 | ECTA Annex 4B not retrieved: general rule CTSH + 35% QVC applies to unlisted lines; listed lines unknown |
-| UAE           | tariff_shift_plus_VA(<=40%)          |    3520 |         24567.6 |         770.4 |                       578.9 | Standard manufactured goods: tariff shift + 40% value-add; depends on each firm's imported-input share   |
-| UAE           | tariff_shift_plus_low_VA(<=10%)      |       9 |          8965.4 |         437.8 |                       331.1 | Low hurdle: tariff shift + 3.5-7% value-add (gold jewellery, diamonds)                                   |
-| UAE           | tariff_shift_plus_VA(>40%)           |      97 |          1356.7 |          67.7 |                        51.2 | Higher hurdle: 45% value-add (vehicles, aluminium)                                                       |
-| UAE           | wholly_obtained                      |     296 |          2596.7 |          46.4 |                        34.8 | Raw/agri goods: qualify if grown/produced in India                                                       |
-| UAE           | special_process                      |     123 |           546.7 |          19.6 |                        14.7 | Certified bars / melt-and-pour rules                                                                     |
-| UAE           | tariff_shift_only                    |       1 |            71.7 |           3.6 |                         2.7 | Tariff shift only                                                                                        |
+| destination   | origin_class                    |   lines |   exports_usd_m |   gross_usd_m |   uncaptured_net_base_usd_m | reading                                                                                                |
+|:--------------|:--------------------------------|--------:|----------------:|--------------:|----------------------------:|:-------------------------------------------------------------------------------------------------------|
+| AUS           | tariff_shift_plus_VA(<=40%)     |    2962 |          7450.4 |         107.5 |                        16.2 | Standard manufactured goods: tariff shift + 40% value-add; depends on each firm's imported-input share |
+| AUS           | special_process                 |      63 |            34.6 |           1   |                         0.1 | Certified bars / melt-and-pour rules                                                                   |
+| AUS           | tariff_shift_only               |      45 |            47.3 |           0.7 |                         0.1 | Tariff shift only                                                                                      |
+| AUS           | wholly_obtained                 |     160 |           203.2 |           0.4 |                         0.1 | Raw/agri goods: qualify if grown/produced in India                                                     |
+| UAE           | tariff_shift_plus_VA(<=40%)     |    3520 |         24567.6 |         770.4 |                       578.9 | Standard manufactured goods: tariff shift + 40% value-add; depends on each firm's imported-input share |
+| UAE           | tariff_shift_plus_low_VA(<=10%) |       9 |          8965.4 |         437.8 |                       331.1 | Low hurdle: tariff shift + 3.5-7% value-add (gold jewellery, diamonds)                                 |
+| UAE           | tariff_shift_plus_VA(>40%)      |      97 |          1356.7 |          67.7 |                        51.2 | Higher hurdle: 45% value-add (vehicles, aluminium)                                                     |
+| UAE           | wholly_obtained                 |     296 |          2596.7 |          46.4 |                        34.8 | Raw/agri goods: qualify if grown/produced in India                                                     |
+| UAE           | special_process                 |     123 |           546.7 |          19.6 |                        14.7 | Certified bars / melt-and-pour rules                                                                   |
+| UAE           | tariff_shift_only               |       1 |            71.7 |           3.6 |                         2.7 | Tariff shift only                                                                                      |
 
 ## National (pilot markets)
 

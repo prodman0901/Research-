@@ -4,7 +4,7 @@ INFO,AUS: lines where HS6 maps to several tariff lines with different rates (sim
 MEDIUM,UAE: export lines without a usable tariff rate,205,USD 0.56bn (1.5% of exports) not valued; savings understated for these lines
 INFO,UAE: lines where HS6 maps to several tariff lines with different rates (simple average used),25,No HS8 export weights available; rate is the unweighted mean of national lines
 HIGH,Origin compliance of actual exporters unverifiable,7502,"UAE: official PSR parsed (138 of 139 table entries; entry 33, HS 2201/2202 etc., not parsed - falls back to chapter rule). Whether an exporter's inputs meet the tariff-shift/value-add test is not observable, so gross is an upper bound."
-HIGH,ECTA Annex 4B (product-specific rules) NOT retrieved,3251,dfat.gov.au unreachable from the build environment; only the general rule (CTSH + 35% QVC for unlisted lines) from the ABF guide is recorded. Put the Annex 4B text in data/raw/roo/ and extend src/origin.py.
+MEDIUM,"ECTA rules: Annex 4B lists only chapters 1-22, 41, 43, 47, 52, 71, 72; everything else uses the General Rule",3251,"Annex 4B is HS2017, trade data HS2022: a few renumbered lines may fall to the general rule wrongly. General Rule = CTSH + QVC 35% (build-up) / 45% (build-down)."
 HIGH,Product-level utilisation unavailable,7502,Only national anchors exist: AUS 84% (secondary report of Dept of Commerce); UAE ~20% = derived proxy (COO-backed exports / total exports). Numerator verified at PIB 18-Feb-2025. Applied uniformly to all lines; supply data/manual/utilisation_by_hs.csv for product-level.
 HIGH,"Compliance costs are scenario parameters, not sourced data",3,"{'low': 0.1, 'base': 0.25, 'high': 0.5} % of preferential trade value (config.py). Replace with surveyed costs when available."
 MEDIUM,UAE MFN baseline is the Annex 2B base rate (Dec 2021),4251,Not re-verified against the current GCC tariff; later GCC amendments may differ
@@ -15,4 +15,4 @@ MEDIUM,Tariff quotas / specific duties,41,AU compound/specific duties and UAE ta
 INFO,HS edition bridge,2,Only HS2022 8517.13/8517.14 -> 8517.12 mapped (data/manual/hs_concordance.csv). Other edition mismatches stay unmatched
 INFO,Agreements not in pilot,2,EU: India-EU FTA signed 16 Dec 2026; NOT in force (expected 2027). Excluded: no preferential tariff applies in trade year 2025.; UK: India-UK CETA in force from 15 Jul 2026. Not applicable to trade year 2025; add when a complete post-July-2026 year exists.
 INFO,Blocked / unavailable sources,4,"WITS (Cloudflare 403), MacMap (registration/403), WTO TTD (API key), ITC TradeMap (login). Manual-upload slot: data/manual/"
-INFO,Automated validation checks failing,0,"16 checks, see out/validation_results.csv"
+INFO,Automated validation checks failing,0,"18 checks, see out/validation_results.csv"

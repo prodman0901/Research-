@@ -26,10 +26,19 @@ def uae_origin(hs6_list):
         out.append(dict(hs6=h, rule_text=" | ".join(sorted(set(r.rule_text))), rule_level=lvl, va_min=va.min() if len(va) else np.nan, va_max=va.max() if len(va) else np.nan, origin_class=cls,
                         origin_source="India CEPA-UAE Rules 2022 Annexure-B (Product Specific Rules)"))
     return pd.DataFrame(out)
+def ecta_origin(hs6_list):
+    """ECTA: Annex 4B (HS2017, listed chapters 1-22/41/43/47/52/71/72) else the General Rule CTSH + QVC 35% (build-up) / 45% (build-down)."""
+    p = pd.read_csv(os.path.join(CLEAN, "ecta_psr.csv"), dtype={"hs6_hs2017": str}).set_index("hs6_hs2017")
+    out = []
+    for h in hs6_list:
+        if h in p.index:
+            r = p.loc[h]; out.append(dict(hs6=h, rule_text=r.rule_text, rule_level="annex_4B_hs6", va_min=r.easiest_alt_va, va_max=r.easiest_alt_va, origin_class=r.easiest_alt_class,
+                                           origin_source="ECTA Annex 4B via Indian Rules Annexure Section B (" + str(r.name) + ")"))
+        else:
+            out.append(dict(hs6=h, rule_text="General Rule: CTSH + QVC>=35% (build-up) / >=45% (build-down)", rule_level="general_rule", va_min=35.0, va_max=45.0,
+                            origin_class="tariff_shift_plus_VA(<=40%)", origin_source="ECTA Art 4.x General Rule (ABF guide 17 Mar 2023); line not in Annex 4B (HS2017 vs HS2022 renumbering may misclassify a few lines)"))
+    return pd.DataFrame(out)
 def build(m):
     u = uae_origin(sorted(m[m.destination == "UAE"].hs6.unique())); u["destination"] = "UAE"
-    a = pd.DataFrame({"hs6": sorted(m[m.destination == "AUS"].hs6.unique())}); a["destination"] = "AUS"
-    a["rule_text"] = "General Rule: CTSH + QVC>=35% (build-up) or >=45% (build-down), unless listed in Annex 4B (table NOT retrieved)"
-    a["rule_level"] = "general_rule_only"; a["origin_class"] = "ecta_general_rule_or_unretrieved_PSR"; a["va_min"] = 35.0; a["va_max"] = 45.0
-    a["origin_source"] = "ABF 'ECTA Rules of Origin' guide, 17 Mar 2023 (https://www.abf.gov.au/free-trade-agreements/files/ECTA-rules-of-origin.pdf)"
+    a = ecta_origin(sorted(m[m.destination == "AUS"].hs6.unique())); a["destination"] = "AUS"
     return pd.concat([u, a], ignore_index=True)
