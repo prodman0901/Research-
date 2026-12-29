@@ -1,5 +1,5 @@
 # Data quality & assumptions report
-Generated 2026-12-28T10:49:17Z - trade year 2025 - markets: UAE, Australia
+Generated 2026-12-29T00:11:46Z - trade year 2025 - markets: UAE, Australia
 
 ## Status of agreements
 
@@ -33,7 +33,7 @@ Generated 2026-12-28T10:49:17Z - trade year 2025 - markets: UAE, Australia
 ## Utilisation anchors used
 
 - UAE: 20.4% (derived_proxy) - USD 19.87bn COO-backed exports / USD 97.5bn total India exports to UAE (May-2022..Feb-2025, approx. month weights). Source: PIB press release 18 Feb 2025 PRID 2104450 (COO count and value; fetched & read) + UN Comtrade denominator. Primary source verified: True
-- AUS: 84.0% (official_stated_secondary) - Share of Indian export value using ECTA preference since implementation (Dept of Commerce, Aug 2025). Source: Business Standard / Tribune reporting of Dept of Commerce statement (secondary; primary PIB/Parliament reply not retrieved). Primary source verified: False
+- AUS: 25.0% (official_stated_secondary) - Midpoint of RBI Governor's reported 20-30% of eligible exports using FTA benefits (Nov 2026, press report). A 84% ECTA figure (Dept of Commerce via press, Aug 2025) conflicts and is NOT used.. Source: Press report of RBI Governor remarks (secondary); conflicting 84% figure: Business Standard/Tribune. Primary source verified: False
 
 ## Sources
 - Exports: UN Comtrade API (https://comtradeapi.un.org/), reporter India 699, HS6 annual, FOB

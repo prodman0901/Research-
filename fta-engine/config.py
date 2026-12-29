@@ -17,8 +17,8 @@ COMPLIANCE_COST_PCT_SCENARIOS = {"low": 0.10, "base": 0.25, "high": 0.50}
 BASE_SCENARIO = "base"
 # Officially stated utilisation anchors (value share of exports using preference). Only add figures with a source.
 UTILISATION_ANCHORS = {
-  "AUS": dict(rate=0.84, basis="Share of Indian export value using ECTA preference since implementation (Dept of Commerce, Aug 2025)",
-              source="Business Standard / Tribune reporting of Dept of Commerce statement (secondary; primary PIB/Parliament reply not retrieved)", verified_primary=False),
+  "AUS": dict(rate=0.25, basis="Midpoint of RBI Governor's reported 20-30% of eligible exports using FTA benefits (Nov 2026, press report). A 84% ECTA figure (Dept of Commerce via press, Aug 2025) conflicts and is NOT used.",
+              source="Press report of RBI Governor remarks (secondary); conflicting 84% figure: Business Standard/Tribune", verified_primary=False),
   "UAE": dict(rate=None, basis="Only COO counts and cumulative COO-backed exports published (240,000 COOs / USD 19.87bn by Feb 2025; 4.45 lakh COOs by Jul 2026)",
               source="PIB / Lok Sabha replies via press summaries (secondary)", verified_primary=False),
 }
